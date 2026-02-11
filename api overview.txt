@@ -1,0 +1,308 @@
+🔹 What is an API?
+
+API stands for Application Programming Interface.
+
+An API is a bridge that allows two different software applications to communicate with each other.
+
+👉 In simple words:
+An API is like a waiter in a restaurant.
+
+🍽️ Real-Life Example (Restaurant)
+
+You (client) → Give order
+
+Waiter (API) → Takes your order to kitchen
+
+Kitchen (server/database) → Prepares food
+
+Waiter (API) → Brings food back to you
+
+You don’t go inside the kitchen.
+You just use the waiter.
+
+Similarly:
+
+You don’t access the database directly.
+
+You send a request through an API.
+
+API gives you the response.
+
+🔹 Why Do We Need APIs?
+
+APIs help:
+
+Connect frontend and backend
+
+Share data between systems
+
+Access third-party services
+
+Build mobile & web applications
+
+Automate tasks
+
+🔹 Example in Real World Applications
+🌦️ Weather App
+
+When you open a weather app:
+
+It doesn’t know weather itself.
+
+It calls a Weather API
+
+API returns temperature, humidity, etc.
+
+💳 Payment System
+
+When you pay online:
+
+Website uses Payment API
+
+API connects to bank
+
+Confirms payment
+
+🔹 Types of APIs
+1️⃣ Web API
+
+Used over internet (most common)
+Example:
+
+REST API
+
+SOAP API
+
+2️⃣ Library API
+
+Functions provided by programming libraries.
+Example:
+
+Java Math API
+
+Python datetime API
+
+3️⃣ Operating System API
+
+Allows programs to interact with OS.
+Example:
+
+Windows API
+
+🔹 What is REST API?
+
+Most popular API type today.
+
+REST API works using:
+
+HTTP methods
+
+JSON format
+
+Common HTTP methods:
+
+Method	Purpose
+GET	Get data
+POST	Send data
+PUT	Update data
+DELETE	Delete data
+🔹 Example of a Simple API Call
+
+Example URL:
+
+https://api.example.com/users
+
+
+If you send:
+
+GET request:
+
+You get:
+
+[
+  {
+    "id": 1,
+    "name": "Ganesh"
+  }
+]
+
+
+That data comes from server through API.
+
+🔹 API Components
+
+Endpoint → URL where API is available
+
+Request → What you send
+
+Response → What server returns
+
+Headers → Extra information
+
+Authentication → API key / token for security
+
+🔹 API in Web Development (Frontend + Backend)
+
+Example:
+
+Frontend (HTML/JS) → Calls API
+Backend (Node/Java/Python) → Handles logic
+Database → Stores data
+
+Flow:
+
+Browser → API → Server → Database
+
+🔹 Simple JavaScript Example (Calling API)
+fetch("https://jsonplaceholder.typicode.com/users")
+  .then(response => response.json())
+  .then(data => console.log(data));
+
+
+This fetches user data from an API.
+
+🔹 Advantages of API
+
+✅ Saves time
+✅ Reusable
+✅ Secure
+✅ Scalable
+✅ Connects different systems
+
+✅ 1️⃣ Types of APIs Based on Access (Who Can Use Them)
+🔹 1. Open API (Public API)
+
+Available for everyone
+
+Anyone can use it
+
+May require API key
+
+Example:
+
+Google Maps API
+
+Weather API
+
+👉 Used in public apps and websites.
+
+🔹 2. Partner API
+
+Shared only with specific business partners
+
+Requires authentication
+
+Not publicly available
+
+Example:
+
+Payment gateway APIs (shared with merchants)
+
+Shipping company APIs
+
+🔹 3. Internal API (Private API)
+
+Used inside a company
+
+Not exposed to public
+
+Helps internal systems communicate
+
+Example:
+
+HR system API inside a company
+
+Employee database API
+
+🔹 4. Composite API
+
+Combines multiple APIs into one call
+
+Saves time and reduces multiple requests
+
+Example:
+Instead of:
+
+Calling User API
+
+Calling Order API
+
+Calling Payment API
+
+You call:
+
+One Composite API
+
+✅ 2️⃣ Types of APIs Based on Architecture / Technology
+🔹 1. REST API (Most Popular)
+
+Uses HTTP methods (GET, POST, PUT, DELETE)
+
+Returns data mostly in JSON
+
+Simple and lightweight
+
+📌 Example:
+
+GET /users
+POST /users
+
+
+👉 Used in modern web and mobile apps.
+
+🔹 2. SOAP API
+
+Uses XML format
+
+More secure but complex
+
+Used in enterprise systems (banking, finance)
+
+🔹 3. Graph-QL API
+
+Client can request only needed data
+
+Flexible and efficient
+
+Developed by Facebook
+
+Example:
+Instead of getting all user data,
+You can request only:
+
+{
+  user {
+    name
+    email
+  }
+}
+
+🔹 4. RPC API (Remote Procedure Call)
+
+Calls functions on remote server
+
+Can use JSON-RPC or XML-RPC
+
+🔹 5. WebSocket API
+
+Real-time communication
+
+Two-way communication
+
+👉 Used in:
+
+Chat applications
+
+Live notifications
+
+Online games
+
+📌 Quick Summary Table:
+  Type	          Description	           Example
+Open API	Publicly available	Google Maps
+Internal API	Used inside company	HR system
+REST API	Uses HTTP & JSON	Most websites
+SOAP API	Uses XML	        Banking
+Graph-QL	Flexible data query	Facebook apps
+WebSocket	Real-time	        Chat apps
+
